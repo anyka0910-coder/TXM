@@ -1,0 +1,9 @@
+# Только файлы дистрибутива
+/*
+!/.gitignore
+!/README.md
+!/TaxiDriver.lua
+!/resource/
+/resource/*
+!/resource/TXM-background.png
+!/resource/TXM-taxi.png
